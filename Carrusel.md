@@ -1,4 +1,4 @@
-^^^
+```
 <!-- Carrusel: Inicio -->
 <div id="myCarousel" class="carousel slide">
 	<ol class="carousel-indicators">
@@ -87,4 +87,4 @@ javascripts
 </script>
 
 
-^^^
+```
