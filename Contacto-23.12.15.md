@@ -99,15 +99,44 @@
 
 				<div class="form-group">
 					<div class="col-lg-offset-2 col-lg-10">
-						<a href="" class="btn btn-default btn-le">Enviar</a>
+						<a href="#modal-id" data-toggle="modal" class="btn btn-default btn-lg">Enviar</a>
 					</div>
 					<br>
 				</div>
 			</form>
 		</div>
 
+<div class="modal fade" id="modal-id">
+	<div class="modal-dialog">
+		<div class="modal-content">
+			<div class="modal-header">
+				<button type="button" class="close" data-dismiss="modal" aria-hidden="true">&times;</button>
+				<h4 class="modal-title">Modal title</h4>
+			</div>
+			<div class="modal-body">
+				
+			</div>
+			<div class="modal-footer">
+				<button type="button" class="btn btn-default" data-dismiss="modal">Cerrar</button>
+				<a href="index.html" class="btn btn-default">Enviar</a>
+				
+			</div>
+		</div>
+	</div>
+</div>
+
 		<div class="col-sm-4">
-			
+		<img src="./assets/img/office.jpg" class="img-responsive img-circle" alt="">
+		<hr>
+		<address>
+						<h3>Tame</h3> 
+						<span class="glyphicon glyphicon-map-marker"aria-hidden="true">
+						Gregorio Gea, 61 <br>
+						&nbsp;&nbsp;Mislata <br>
+						<a href="mailto: tame@formacion.com"><span class="glyphicon glyphicon-envelope" aria-hidden="true"></span> tame@formacion.com</a><br>
+						<a href="Tel: 96 3597244"> <span class="glyphicon glyphicon-phone-alt" aria-hidden="true"> </span> 96 3597244</a><br>
+					</address>
+
 		</div>
 	</div>
 </div>
@@ -212,4 +241,3 @@
 
 <!-- Intervalo para la fotos del Carrusel: Fin -->
 </html>
-```
